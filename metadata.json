@@ -1,0 +1,5 @@
+{
+  "name": "Health Assistant App",
+  "description": "A multilingual, voice-enabled health guidance system with profile management and risk detection.",
+  "requestFramePermissions": ["microphone"]
+}
